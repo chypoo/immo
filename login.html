@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion Admin - IMMOBILIER BUDGET PLUS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-box">
+            <div class="login-header">
+                <div class="login-icon">🔐</div>
+                <h1>Connexion Administrateur</h1>
+                <p>IMMOBILIER BUDGET PLUS</p>
+            </div>
+
+            <div id="errorMessage" class="error-message"></div>
+            <div id="attemptsWarning" class="attempts-warning"></div>
+
+            <!-- SUPPRIMEZ CE BLOC APRÈS LES TESTS -->
+            <div class="demo-credentials">
+                <strong>📌 Identifiants de connexion :</strong><br>
+                Username: <strong>admin</strong><br>
+                Mot de passe: <strong>Budget2026</strong>
+            </div>
+
+            <form class="login-form" onsubmit="handleLogin(event)">
+                <div class="form-group">
+                    <label for="username">Nom d'utilisateur</label>
+                    <div class="input-wrapper">
+                        <span class="input-icon">👤</span>
+                        <input 
+                            type="text" 
+                            id="username" 
+                            placeholder="Entrez votre nom d'utilisateur"
+                            autocomplete="username"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Mot de passe</label>
+                    <div class="input-wrapper">
+                        <span class="input-icon">🔒</span>
+                        <input 
+                            type="password" 
+                            id="password" 
+                            placeholder="Entrez votre mot de passe"
+                            autocomplete="current-password"
+                            required
+                        >
+                        <span class="password-toggle" onclick="togglePassword()">👁️</span>
+                    </div>
+                </div>
+
+                <div class="remember-forgot">
+                    <label class="remember-me">
+                        <input type="checkbox" id="rememberMe">
+                        <span>Se souvenir de moi</span>
+                    </label>
+                    <a href="#" class="forgot-password" onclick="showForgotPassword(); return false;">Mot de passe oublié ?</a>
+                </div>
+
+                <button type="submit" class="btn-login">
+                    🔓 Se connecter
+                </button>
+            </form>
+
+            <div class="security-info">
+                🔒 Connexion sécurisée • Vos données sont protégées
+            </div>
+
+            <div class="back-to-site">
+                <a href="index.html">← Retour au site</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+</html>
